@@ -34,6 +34,14 @@
   <sub>🔒 唯一官方渠道：<a href="https://kurocat.org/"><strong>kurocat.org（唯一官网）</strong></a> · <a href="https://pan.quark.cn/s/673684ea4103"><strong>夸克网盘（KuroCat 谦一_官方）</strong></a> · <a href="https://github.com/qianyiai/KuroCat">GitHub</a> · <a href="https://github.com/qianyiai/homebrew-tap">Homebrew Tap</a> · <a href="https://kurocat.org/security/">防伪安全公告</a></sub>
 </div>
 
+> [!NOTE]
+> **🦊 本 Fork 的定制（jda-Lcj）**
+> 基于上游 `qianyiai/KuroCat` v5.1.3（MIT）二次开发，改动如下：
+> - `locales/zh-CN.json`：菜单标题、托盘提示、经典小黑猫品种名加入个性化昵称"紫倒铠"
+> - `index.html`：右键菜单头部默认文字同步为个性化标题
+>
+> 以上为界面文案定制，不影响原功能。要用上改版需自行编译（见下方"自行编译"说明）；直接安装官方 Release 安装包则为原版界面。
+
 > [!TIP]
 > **☁️ 官方夸克网盘高速分流（内含 Windows / macOS / Android 安装包）**
 >

@@ -5,7 +5,7 @@
     "code": "zh-CN"
   },
   "menu": {
-    "header": "🐈‍⬛ KuroCat 小黑猫",
+    "header": "🐈‍⬛ 紫倒铠的 KuroCat",
     "close_title": "关闭菜单 (Esc)",
     "tab_appearance": "🐱 外观与互动",
     "tab_system": "⚙️ 键盘·OBS·系统",
@@ -114,7 +114,7 @@
     "quit": "退出"
   },
   "breeds": {
-    "black": "经典小黑猫",
+    "black": "紫倒铠の小黑猫",
     "ragdoll": "暖奶茶布偶猫",
     "orange-tabby": "大橘猫",
     "calico": "三花猫",
@@ -139,7 +139,7 @@
     "game_admin_hint": "游戏以管理员运行，提权后可同步键鼠"
   },
   "tray": {
-    "tooltip": "KuroCat",
+    "tooltip": "紫倒铠的 KuroCat",
     "tooltip_admin": "KuroCat（管理员 · 游戏模式就绪）",
     "toggle_show": "显示 / 隐藏小黑猫",
     "pause_guard": "暂停监听并隐藏（游戏反作弊护航）",
